@@ -1,0 +1,88 @@
+[0m00:26:40.738307 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E372F91D50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E3742503A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E374250190>]}
+
+
+============================== 00:26:40.752743 | eb9164fa-5ea3-4cba-940c-9877ef3a28cd ==============================
+[0m00:26:40.752743 [info ] [MainThread]: Running with dbt=1.11.8
+[0m00:26:40.752743 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Keerthi\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init fintech_dbt', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m00:26:42.503268 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Keerthi\.dbt
+[0m00:26:42.524236 [debug] [MainThread]: Starter project path: C:\Users\Keerthi\AppData\Local\Programs\Python\Python310\lib\site-packages\dbt\include\starter_project
+[0m00:26:42.775819 [info ] [MainThread]: 
+Your new dbt project "fintech_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m00:26:42.779514 [info ] [MainThread]: Setting up your profile.
+[0m00:28:48.009819 [info ] [MainThread]: Profile fintech_dbt written to C:\Users\Keerthi\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m00:28:48.013349 [debug] [MainThread]: Command `dbt init` succeeded at 00:28:48.013349 after 127.54 seconds
+[0m00:28:48.013349 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E372F91D50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E374251240>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E374251600>]}
+[0m00:28:48.013349 [debug] [MainThread]: Flushing usage events
+[0m00:28:49.459490 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:29:58.268625 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021046C1DD80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021047EE87C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021047EE8550>]}
+
+
+============================== 00:29:58.284539 | 77d30947-ad5e-4d0d-8f0e-0ad32c9e8f9d ==============================
+[0m00:29:58.284539 [info ] [MainThread]: Running with dbt=1.11.8
+[0m00:29:58.287087 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Keerthi\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m00:29:59.961199 [info ] [MainThread]: dbt version: 1.11.8
+[0m00:29:59.970164 [info ] [MainThread]: python version: 3.10.11
+[0m00:29:59.972847 [info ] [MainThread]: python path: C:\Users\Keerthi\AppData\Local\Programs\Python\Python310\python.exe
+[0m00:29:59.976670 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m00:30:00.221397 [info ] [MainThread]: Using profiles dir at C:\Users\Keerthi\.dbt
+[0m00:30:00.231747 [info ] [MainThread]: Using profiles.yml file at C:\Users\Keerthi\.dbt\profiles.yml
+[0m00:30:00.231747 [info ] [MainThread]: Using dbt_project.yml file at E:\FINTECH PLATFORM\dbt_project.yml
+[0m00:30:00.238233 [info ] [MainThread]: adapter type: postgres
+[0m00:30:00.239918 [info ] [MainThread]: adapter version: 1.10.0
+[0m00:30:00.243172 [info ] [MainThread]: Configuration:
+[0m00:30:00.244954 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:30:00.246324 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:30:00.246324 [info ] [MainThread]: Required dependencies:
+[0m00:30:00.249595 [debug] [MainThread]: Executing "git --help"
+[0m00:30:00.377829 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:30:00.377829 [debug] [MainThread]: STDERR: "b''"
+[0m00:30:00.377829 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:30:00.377829 [info ] [MainThread]: Connection:
+[0m00:30:00.387298 [info ] [MainThread]:   host: localhost
+[0m00:30:00.388469 [info ] [MainThread]:   port: 5433
+[0m00:30:00.388469 [info ] [MainThread]:   user: postgres
+[0m00:30:00.394223 [info ] [MainThread]:   database: fintech_platform
+[0m00:30:00.397547 [info ] [MainThread]:   schema: analytics
+[0m00:30:00.397547 [info ] [MainThread]:   connect_timeout: 10
+[0m00:30:00.401278 [info ] [MainThread]:   role: None
+[0m00:30:00.404555 [info ] [MainThread]:   search_path: None
+[0m00:30:00.406988 [info ] [MainThread]:   keepalives_idle: 0
+[0m00:30:00.408933 [info ] [MainThread]:   sslmode: None
+[0m00:30:00.411619 [info ] [MainThread]:   sslcert: None
+[0m00:30:00.411619 [info ] [MainThread]:   sslkey: None
+[0m00:30:00.414775 [info ] [MainThread]:   sslrootcert: None
+[0m00:30:00.418134 [info ] [MainThread]:   application_name: dbt
+[0m00:30:00.418134 [info ] [MainThread]:   retries: 1
+[0m00:30:00.423395 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m00:30:01.479908 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m00:30:06.358334 [debug] [MainThread]: Using postgres connection "debug"
+[0m00:30:06.358334 [debug] [MainThread]: On debug: select 1 as id
+[0m00:30:06.364181 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:30:06.608993 [debug] [MainThread]: SQL status: SELECT 1 in 0.245 seconds
+[0m00:30:06.610854 [debug] [MainThread]: On debug: Close
+[0m00:30:06.610854 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m00:30:06.610854 [info ] [MainThread]: [31m1 check failed:[0m
+[0m00:30:06.610854 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <E:\FINTECH PLATFORM\dbt_project.yml> not found
+
+[0m00:30:06.619376 [debug] [MainThread]: Command `dbt debug` failed at 00:30:06.619376 after 8.60 seconds
+[0m00:30:06.619376 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:30:06.625918 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021046C1DD80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210480349D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021048034DF0>]}
+[0m00:30:06.627681 [debug] [MainThread]: Flushing usage events
+[0m00:30:09.160270 [debug] [MainThread]: An error was encountered while trying to flush usage events
